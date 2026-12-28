@@ -1,9 +1,10 @@
 <div align="center">
 
-<h1 align="center">Aymen Frewan</h1>
+<h1>Aymen Frewan</h1>
 
-<h3 align="center">
-</h3>
+<h3>IT Support & Networking | Network Engineering | Hardware Maintenance</h3>
+
+<br>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=58A6FF&center=true&vCenter=true&width=500&lines=IT+Support+%26+Networking;Network+Engineering;Hardware+Maintenance;Cloud+Computing;Always+Learning%2C+Always+Growing"/>
 
@@ -33,8 +34,6 @@
 ```yaml
 Name: Aymen Frewan
 Location: Amman, Jordan
-Education: Network Engineering
-University: Irbid National University
 Role: IT Support & Networking | Network Engineering | Hardware Maintenance
 
 Interests:
@@ -80,21 +79,9 @@ Currently Learning:
 | Network Services | DHCP, DNS, NAT |
 | Hardware | PC Maintenance, Hardware Diagnostics |
 | IT Support | Hardware & Software Troubleshooting |
-| Virtualization | VirtualBox | VMWare |
+| Virtualization | VirtualBox |
 | Cloud Computing | AWS VPC Fundamentals |
 | Operating Systems | Windows, Linux |
-
----
-
-## 💼 Experience
-
-### IT Maintenance — Rashrash
-**Sep 2026 – Dec 2026**
-
-- Performed computer and laptop maintenance.
-- Diagnosed hardware and network adapter issues.
-- Troubleshot operating system and connectivity problems.
-- Provided technical support for university devices.
 
 ---
 
