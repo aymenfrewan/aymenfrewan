@@ -1,6 +1,9 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:102A43,100:164E80&height=220&section=header&text=Aymen%20Frewan&fontSize=60&fontColor=58A6FF&animation=fadeIn&fontAlignY=38&desc=IT%20Support%20%26%20Networking%20%7C%20Network%20Engineering%20%7C%20Hardware%20Maintenance&descSize=17&descAlignY=58&descAlign=50"/>
+<h1 align="center">Aymen Frewan</h1>
+
+<h3 align="center">
+</h3>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=58A6FF&center=true&vCenter=true&width=500&lines=IT+Support+%26+Networking;Network+Engineering;Hardware+Maintenance;Cloud+Computing;Always+Learning%2C+Always+Growing"/>
 
